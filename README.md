@@ -21,7 +21,7 @@ go run .
 Notes
 
 - Data is stored in memory and will be lost on restart.
-- Developer guide with extended steps is available locally at `LOCAL_GUIDE.md` (this file is intentionally not committed).
+
 
 Contributing
 
