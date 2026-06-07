@@ -1,0 +1,23 @@
+# Go build outputs
+*.exe
+*.out
+*.o
+
+# Dependency directories
+vendor/
+
+# Editor/temp files
+.vscode/
+.idea/
+*.swp
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local environment/secrets
+.env
