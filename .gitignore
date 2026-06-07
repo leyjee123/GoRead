@@ -21,3 +21,6 @@ Thumbs.db
 
 # Local environment/secrets
 .env
+
+# Local developer guide (kept out of repo)
+LOCAL_GUIDE.md
